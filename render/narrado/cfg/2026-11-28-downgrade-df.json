@@ -1,0 +1,62 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "IMPRENSA",
+ "credito": "Fonte: Digital Foundry (via ANTI/HYPE) · Imagens: Rockstar Games",
+ "kicker": "ANÁLISE DA DIGITAL FOUNDRY",
+ "titulo": "GTA 6 teve downgrade gráfico?",
+ "tituloPx": 76,
+ "clips": [
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 60,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 30,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 45,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 20,
+   "d": 5
+  }
+ ],
+ "frases": [
+  {
+   "texto": "GTA 6 teve downgrade gráfico?",
+   "t0": 0,
+   "t1": 3.4
+  },
+  {
+   "texto": "A Digital Foundry comparou os 4 trailers com o jogo final",
+   "t0": 3.4,
+   "t1": 8
+  },
+  {
+   "texto": "Conclusão: não houve downgrade visual",
+   "t0": 8,
+   "t1": 11.5
+  },
+  {
+   "texto": "Ressalva: quedas de quadros no PS5 padrão em trechos não mostrados",
+   "t0": 11.5,
+   "t1": 15.8
+  },
+  {
+   "texto": "Os relatos pós-patch de 23/11 são outro assunto",
+   "t0": 15.8,
+   "t1": 19
+  },
+  {
+   "texto": "Análise de terceiros, não oficial",
+   "t0": 19,
+   "t1": 99
+  }
+ ]
+}
