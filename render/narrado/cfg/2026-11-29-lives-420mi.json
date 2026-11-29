@@ -1,0 +1,62 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "IMPRENSA",
+ "credito": "Fonte: Streams Charts (via ANTI/HYPE) · Imagens: Rockstar Games",
+ "kicker": "AUDIÊNCIA DAS LIVES",
+ "titulo": "Quantas horas de lives de GTA 6?",
+ "tituloPx": 64,
+ "clips": [
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 50,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 100,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 125,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 45,
+   "d": 5
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Quantas horas de lives de GTA 6 já foram vistas?",
+   "t0": 0,
+   "t1": 3.4
+  },
+  {
+   "texto": "420 milhões de horas em uma semana",
+   "t0": 3.4,
+   "t1": 7.2
+  },
+  {
+   "texto": "De 18 a 25/11, em Twitch, YouTube e Kick",
+   "t0": 7.2,
+   "t1": 11
+  },
+  {
+   "texto": "Maior pico: IlloJuan, com 562 mil ao vivo",
+   "t0": 11,
+   "t1": 14.8
+  },
+  {
+   "texto": "Paulinho O Loko ficou em 3º, com 453 mil",
+   "t0": 14.8,
+   "t1": 18.2
+  },
+  {
+   "texto": "Dados da Streams Charts, não da Rockstar",
+   "t0": 18.2,
+   "t1": 99
+  }
+ ]
+}
