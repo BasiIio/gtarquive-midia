@@ -1,0 +1,21 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "IMPRENSA",
+ "credito": "Fonte: VGC (Rob Nelson, Rockstar North) · Imagens: Rockstar Games",
+ "kicker": "PARQUE DE DIVERSÕES?",
+ "titulo": "GTA 6 tem um Disney World?",
+ "tituloPx": 70,
+ "clips": [
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4","ss":30,"d":5},
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4","ss":70,"d":5},
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4","ss":90,"d":5},
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4","ss":20,"d":5}
+ ],
+ "frases": [
+  {"texto":"GTA 6 tem um parque tipo Disney World?","t0":0,"t1":3.6},
+  {"texto":"Não, segundo a Rockstar","t0":3.6,"t1":7.2},
+  {"texto":"Rob Nelson, da Rockstar North, explicou ao VGC","t0":7.2,"t1":11.5},
+  {"texto":"A história não pedia um parque","t0":11.5,"t1":15},
+  {"texto":"E um parque mal feito seria pior que nenhum","t0":15,"t1":99}
+ ]
+}
