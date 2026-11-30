@@ -11,3 +11,14 @@
 4. Salvar no repositório: bruto em `origem/<criador>/`, final em `reels/AAAA-MM-DD-slug.mp4`, capa em `capas/`.
 5. Publicar: Instagram (vidiq_instagram_publish_reel), TikTok Studio e YouTube Studio (Chrome). Legenda: selo no início, crédito ao canal com link, até 5 hashtags terminando com #GTArchived.
 Regras: o dono autoriza repostar cortes; o crédito ao criador fica sempre visível no vídeo e na legenda. Sem vazamento não confirmado.
+
+## MODELO ATUAL (definido pelo dono em 30/11/2026) — vale acima de tudo
+- Só este formato: reel de easter egg / "o que acontece se você fizer isso", baseado no perfil gta6mck. Esquecer posts de notícia ([IMPRENSA]) e o resto do modelo antigo.
+- 3 posts por dia: manhã, tarde e noite.
+- Duração: 30 a 40 s (o primeiro, Flaco, ficou com 20 s e fica como está).
+- Fonte do vídeo: gameplay de outras pessoas, recortado da internet (YouTube etc.). Sem rosto e sem fala do criador, só a imagem do jogo. Crédito sempre no vídeo e na legenda.
+- Só fatos confirmados, com fonte; sem spoiler da história ("SEM SPOILERS").
+- Estrutura: hook em pergunta/provocação no topo; legenda grande palavra por palavra; narração ElevenLabs voz Mark (AER0pA6w0SVtfnFMyfXG, eleven_v4); capa própria 1080x1920; legenda longa com emojis e pergunta final; até 5 hashtags terminando em #GTArchived.
+- Qualidade: 60 fps constantes (captura em câmera lenta 0,25x no navegador, painel visível, codificação VP9->IVF->x264); sem travadas, sem frame congelado, nunca repetir capa/cena de outro post.
+- Antes de postar: conferir que a conta logada é gtarchived.oficial (Instagram, deve aparecer "Editar perfil") e TikTok GTArchived.
+- Postado em 30/11: Flaco/RDR2 (TikTok + Instagram). YouTube pendente (Chrome sem permissão no canal).
