@@ -1,0 +1,57 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "OFICIAL",
+ "credito": "Fonte: Rockstar Games Support · Imagens: Rockstar Games",
+ "kicker": "PATCH 930.087.001",
+ "titulo": "O patch de hoje destrava o jogo?",
+ "tituloPx": 66,
+ "clips": [
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 45,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 50,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 60,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 10,
+   "d": 5
+  }
+ ],
+ "frases": [
+  {
+   "texto": "O patch de hoje destrava o jogo?",
+   "t0": 0,
+   "t1": 3.6
+  },
+  {
+   "texto": "A Rockstar confirma: ~117 correções (30/11)",
+   "t0": 3.6,
+   "t1": 8
+  },
+  {
+   "texto": "Corrige progresso travado e crashes com tela preta",
+   "t0": 8,
+   "t1": 12.5
+  },
+  {
+   "texto": "Também mexe em áudio, GPS e horário travado",
+   "t0": 12.5,
+   "t1": 16.5
+  },
+  {
+   "texto": "Xbox: framerate certo ao retomar o jogo",
+   "t0": 16.5,
+   "t1": 99
+  }
+ ]
+}
