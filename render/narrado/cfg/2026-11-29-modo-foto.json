@@ -1,0 +1,21 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "IMPRENSA",
+ "credito": "Fonte: TechRadar (Mark Wilson) · Imagens: Rockstar Games",
+ "kicker": "PHOTO STUDIO",
+ "titulo": "GTA 6 tem modo foto?",
+ "tituloPx": 70,
+ "clips": [
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4","ss":45,"d":5},
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4","ss":50,"d":5},
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4","ss":60,"d":5},
+  {"src":"/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4","ss":10,"d":5}
+ ],
+ "frases": [
+  {"texto":"GTA 6 tem modo foto?","t0":0,"t1":3.6},
+  {"texto":"Tem: o Photo Studio","t0":3.6,"t1":7.2},
+  {"texto":"Pause e aperte Quadrado (PS5) ou X (Xbox)","t0":7.2,"t1":11.5},
+  {"texto":"Luzes ajustáveis, profundidade de campo e 17 filtros","t0":11.5,"t1":16},
+  {"texto":"Jogadores chamam de simulador de cinematografia","t0":16,"t1":99}
+ ]
+}
