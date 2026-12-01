@@ -1,0 +1,57 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "OFICIAL",
+ "credito": "Fonte: Rockstar Games (X) · The Game Awards · Imagens: Rockstar Games",
+ "kicker": "THE GAME AWARDS",
+ "titulo": "Dá pra votar em GTA 6 hoje?",
+ "tituloPx": 58,
+ "clips": [
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 45,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 50,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 60,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 10,
+   "d": 5
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Dá pra votar em GTA 6 hoje?",
+   "t0": 0,
+   "t1": 3.6
+  },
+  {
+   "texto": "Dá: GTA 6 está no Players' Voice do TGA",
+   "t0": 3.6,
+   "t1": 8
+  },
+  {
+   "texto": "Rodada 1 fecha hoje, 23h (Brasília)",
+   "t0": 8,
+   "t1": 12.5
+  },
+  {
+   "texto": "São 3 rodadas; cerimônia em 10/12",
+   "t0": 12.5,
+   "t1": 16.5
+  },
+  {
+   "texto": "Voto em thegameawards.com",
+   "t0": 16.5,
+   "t1": 99
+  }
+ ]
+}
