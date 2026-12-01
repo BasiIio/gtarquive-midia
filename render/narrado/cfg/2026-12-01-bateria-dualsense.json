@@ -1,0 +1,57 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "IMPRENSA",
+ "credito": "Fonte: Game Informer via Notebookcheck · Imagens: Rockstar Games",
+ "kicker": "CONTROLE DO PS5",
+ "titulo": "GTA 6 gasta a bateria do controle?",
+ "tituloPx": 52,
+ "clips": [
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 45,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 50,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 60,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 10,
+   "d": 5
+  }
+ ],
+ "frases": [
+  {
+   "texto": "GTA 6 gasta a bateria do controle?",
+   "t0": 0,
+   "t1": 3.6
+  },
+  {
+   "texto": "Sim: ~4h30 no DualSense carregado",
+   "t0": 3.6,
+   "t1": 8
+  },
+  {
+   "texto": "Em outros jogos dura quase o dobro",
+   "t0": 8,
+   "t1": 12.5
+  },
+  {
+   "texto": "Gatilho adaptativo, vibração e alto-falante",
+   "t0": 12.5,
+   "t1": 16.5
+  },
+  {
+   "texto": "Teste da Game Informer, não da Rockstar",
+   "t0": 16.5,
+   "t1": 99
+  }
+ ]
+}
