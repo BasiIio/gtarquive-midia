@@ -1,0 +1,57 @@
+{
+ "voz": "/home/claude/gtarquive-midia/audio/voz/2026-11-25-quick-resume-trilha.mp3",
+ "selo": "OFICIAL",
+ "credito": "Fonte: Rockstar Games (página de música) · Imagens: Rockstar Games",
+ "kicker": "TRILHA ORIGINAL",
+ "titulo": "Tem outra trilha de GTA 6 vindo?",
+ "tituloPx": 56,
+ "clips": [
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 45,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 50,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer1-oficial-bruto.mp4",
+   "ss": 60,
+   "d": 5
+  },
+  {
+   "src": "/home/claude/gtarquive-midia/origem/rockstar/2026-11-13-trailer2-oficial-bruto.mp4",
+   "ss": 10,
+   "d": 5
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Tem outra trilha de GTA 6 vindo?",
+   "t0": 0,
+   "t1": 3.6
+  },
+  {
+   "texto": "Tem: \"Original Score\", dia 11 de dezembro",
+   "t0": 3.6,
+   "t1": 8
+  },
+  {
+   "texto": "É instrumental, composta pelo Justice",
+   "t0": 8,
+   "t1": 12.5
+  },
+  {
+   "texto": "30 faixas, em streaming, CD e vinil",
+   "t0": 12.5,
+   "t1": 16.5
+  },
+  {
+   "texto": "Não é o álbum que já saiu em 19/11",
+   "t0": 16.5,
+   "t1": 99
+  }
+ ]
+}
