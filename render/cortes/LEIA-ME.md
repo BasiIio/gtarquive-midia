@@ -22,3 +22,5 @@ Regras: o dono autoriza repostar cortes; o crédito ao criador fica sempre visí
 - Qualidade: 60 fps constantes (captura em câmera lenta 0,25x no navegador, painel visível, codificação VP9->IVF->x264); sem travadas, sem frame congelado, nunca repetir capa/cena de outro post.
 - Antes de postar: conferir que a conta logada é gtarchived.oficial (Instagram, deve aparecer "Editar perfil") e TikTok GTArchived.
 - Postado em 30/11: Flaco/RDR2 (TikTok + Instagram). YouTube pendente (Chrome sem permissão no canal).
+
+Postado em 01/12: Tommy Vercetti / Ocean View (gameplay MrWasted) no TikTok + Instagram. Captura feita no navegador nativo (painel visivel, Ctrl+Shift+B); fonte 30 fps, rVFC a 0.12x. Proximo: Cool Dog (roteiro pronto).
